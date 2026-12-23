@@ -35,13 +35,25 @@
 //     mobile:9026329956,
 //     address:"india"
 // }
-// // console.log([name]="dk")
+// // console.log([name]="hey")
 // console.log(obj)
 
-const name ="userName"
-const value="Zara"
+// const name ="userName"
+// const value="someone"
 
-const obj1 ={
-    [name]:value
-}
-console.log(obj1)
+// const obj1 ={
+//     [name]:value
+// }
+// console.log(obj1)
+
+ fetch('https://dummyjson.com/carts?limit=10&skip=10')
+.then(res => res.json())
+.then(console.log);
+
+ fetch('https://dummyjson.com/carts?limit=10&skip=10')
+ .then((res)=>{
+    return res.json()
+ })
+.then((data)=>{
+    console.log(data)
+ })
